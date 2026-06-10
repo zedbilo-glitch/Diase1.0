@@ -1,0 +1,6 @@
+{
+  "name": "DIASE",
+  "description": "Decision AI Expert System for logistics, operations and fiscal compliance, aligned with the Algerian Official Gazette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
